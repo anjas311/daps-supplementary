@@ -1,0 +1,3 @@
+[submodule "artifact"]
+	path = artifact
+	url = https://github.com/anjas311/decentralized-research.git
